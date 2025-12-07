@@ -108,4 +108,4 @@ Distributed under the MIT License. See `LICENSE` for more information.
 <!-- CONTACT -->
 ## Contacto
 
-Project Link: [https://github.com/TryNeo/sistema-control-ppp](https://github.com/TryNeo/sistema-control-ppp)
+Project Link: [https://github.com/yesidapazag/sistema-control-ppp](https://github.com/yesidapazag/sistema-control-ppp)
