@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://i.ibb.co/DQstGsn/favicon1.png">
-    <img src="https://i.ibb.co/DQstGsn/favicon1.png" alt="Logo" width="80" height="80">
+  <a href="http://44.220.48.225/favicon1.png">
+    <img src="http://44.220.48.225/favicon1.png" alt="Logo" width="80" height="80">
   </a>
 
   <h3 align="center">Sistema control de practicas pre profesionales</h3>
@@ -32,7 +32,7 @@
         <li><a href="#construido-con">Construido con</a></li>
       </ul>
     </li>
-    <li><a href="#instrucciones-para-instalar-el-sistema-control-ppp">Insrucciones</a></li>
+    <li><a href="#instrucciones-para-instalar-el-sistema-control-ppp">Instrucciones</a></li>
     <li><a href="#license">Licencia</a></li>
     <li><a href="#contact">Contacto</a></li>
   </ol>
@@ -40,22 +40,22 @@
 
 ## Acerca del proyecto
 
-Creador a partir de la necesidad del Instituto Superior Tecnológico Tres de Marzo de no poder tener un buen control para las practicas pre profesionales de sus alumnos donde esta nueva plataforma facilitaria a sus alumnos y docentes de poder llevar un registro de control de las pasantias que haga el estudiante en el instituto
+Creador a partir de la necesidad del Instituto Superior Tecnológico Publico Jorge Basadre de no poder tener un buen control para las practicas pre profesionales de sus alumnos donde esta nueva plataforma facilitaria a sus alumnos y docentes de poder llevar un registro de control de las practicas que haga el estudiante en el instituto
 en cada empresa
 
-[![ppp](https://i.ibb.co/N168wxY/Screenshot-7.jpg)](https://i.ibb.co/N168wxY/Screenshot-7.jpg)
+[![ppp](http://44.220.48.225/iestpjbasadre.jpg)](http://44.220.48.225/iestpjbasadre.jpg)
 
 <hr>
 
-[![ppp](https://i.ibb.co/31VFGSR/Screenshot-8.jpg)](https://i.ibb.co/31VFGSR/Screenshot-8.jpg)
+[![ppp](http://44.220.48.225/iestpjbasadre.jpg)](http://44.220.48.225/iestpjbasadre.jpg)
 
 <hr>
 
-[![ppp](https://i.ibb.co/wSR4yVx/Screenshot-5.jpg)](https://i.ibb.co/wSR4yVx/Screenshot-5.jpg)
+[![ppp](http://44.220.48.225/iestpjbasadre.jpg)](http://44.220.48.225/iestpjbasadre.jpg)
 
 <hr>
 
-[![ppp](https://i.ibb.co/L1vx09w/Screenshot-12.jpg)](https://i.ibb.co/L1vx09w/Screenshot-12.jpg)
+[![ppp](http://44.220.48.225/iestpjbasadre.jpg)](http://44.220.48.225/iestpjbasadre.jpg)
 
 <hr>
 
@@ -85,8 +85,7 @@ En esta sección se mostrará una lista de tecnologías que se usaron para la cr
 * Luego de haber modificado el Insert , se tendra que ejecutar el script en el administrador de base de datos , de preferencia phpmyadmin
 * Se debera crear un nuevo archivo con el nombre <b>secretinfo.php</b> en la siguiente ruta ./config.
 [![ppp](https://i.ibb.co/LRJDrQd/Screenshot-7.jpg)](https://i.ibb.co/LRJDrQd/Screenshot-7.jpg)
-* En el contenido de este archivo se va encontrar datos sencibles , tales como el correo,contraseña y GOOGLE_KEY para el reCAPTCHA y envio de 
-correo electronico , el cual esto es importante para la correcta ejecucion del programa.
+* En el contenido de este archivo se va encontrar datos sencibles , tales como el correo,contraseña y GOOGLE_KEY para el reCAPTCHA y envio de correo electronico , el cual esto es importante para la correcta ejecucion del programa.
 [![ppp](https://i.ibb.co/0YPJKVK/Screenshot-8.jpg)](https://i.ibb.co/0YPJKVK/Screenshot-8.jpg)
 * Se va a necesitar que se genere KEYS para el reCAPTCHAV3 de google, aqui se encontrara mas informacion sobre eso 
 [reCAPTCHA](https://www.google.com/recaptcha/about/).
@@ -108,7 +107,5 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 <!-- CONTACT -->
 ## Contacto
-
-Josue Lopez - ts.josu3@gmail.com
 
 Project Link: [https://github.com/TryNeo/sistema-control-ppp](https://github.com/TryNeo/sistema-control-ppp)

@@ -31,6 +31,11 @@ $(function(){
     searchAlumno(tableHistorialAlumno);
     cargapdf('#pppEmpresarial','modalReporteEmpresarial',9000);
     cargapdf('#pppComunitario','modalReporteComunitario',9000);
+    //cargapdf('#pppFichas','modalReporteComunitario',9000);
+    $('#pppFichas').on('click', function () {
+    let idAlumno = $('#id_alumno').val();
+    window.open(base_url + 'historial-estudiante/fichasppp/' + idAlumno, '_blank');
+    });
 
 });
 
@@ -79,6 +84,10 @@ function searchAlumno(tableHistorialAlumno){
         templateResult: formatRepo,
     }).on('select2:select',function(e){
         let data = e.params.data;
+
+        // guardar id del alumno seleccionado
+        $('#id_alumno').val(data.id);
+
         $('#SearchAlumno').val('');
         $('#SearchAlumno').trigger('change.select2');
         tableHistorialAlumno.ajax.url(base_url+"historial-estudiante/getHistorialEstudiante/"+data.id).load();
@@ -94,7 +103,7 @@ function searchAlumno(tableHistorialAlumno){
 function cargapdf(id,modalName,seconds){
     $(id).click(function(){
         $.LoadingOverlaySetup({
-            image           : "https://i.ibb.co/DQstGsn/favicon1.png",
+            image           : "http://44.220.48.225/favicon1.png",
             imageColor      : "#ffcc00",
             imageAnimation  : "pulse 2.5s",
             imageAutoResize         : true,

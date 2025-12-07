@@ -193,6 +193,6 @@
         $meses_ES = array("Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre");
         $meses_EN = array("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December");
         $nombreMes = str_replace($meses_EN, $meses_ES, $mes);
-        return "Guayaquil, ".$numeroDia." de ".$nombreMes." de ".$anio;
+        return "Mollendo, ".$numeroDia." de ".$nombreMes." de ".$anio;
     }
 

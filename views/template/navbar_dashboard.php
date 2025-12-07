@@ -75,13 +75,13 @@
     <hr style="border-top:1px solid white;">
     <div class="sidebar-brand">
       <a href="<?php echo server_url; ?>dashboard">
-        <img src="https://i.ibb.co/DQstGsn/favicon1.png" alt="logo" width="70" class="shadow-light">
+        <img src="http://44.220.48.225/favicon1.png" alt="logo" width="70" class="shadow-light">
       </a>
     </div>
     <hr style="border-top:1px solid white;">
     <div class="sidebar-brand sidebar-brand-sm">
       <a href="<?php echo server_url; ?>dashboard">
-        <img src="https://i.ibb.co/DQstGsn/favicon1.png" alt="logo" width="50" class="shadow-light">
+        <img src="http://44.220.48.225/favicon1.png" alt="logo" width="50" class="shadow-light">
       </a>
     </div>
     <ul class="sidebar-menu">
@@ -192,7 +192,7 @@
         </li>
       <?php } ?>
       <div class="p-3 hide-sidebar-mini">
-            <a href="https://institutotresdemarzo.edu.ec/" class="btn btn-outline-primary btn-lg btn-block btn-icon-split" target="_blank">
+            <a href="https://tecnologicobasadre.edu.pe/" class="btn btn-outline-primary btn-lg btn-block btn-icon-split" target="_blank">
                 Pagina web <i class="fas fa-pager"></i>
             </a>
       </div>

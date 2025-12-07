@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="https://i.ibb.co/DQstGsn/favicon1.png" sizes="16x16" />
-    <title>Certificado de practicas pre-profesionales</title>
+    <link rel="icon" type="image/png" href="http://44.220.48.225/favicon1.png" sizes="16x16" />
+    <title>Constancia de practicas pre-profesionales</title>
     <style>
         .imagen-logo {
             height: 100px;
@@ -90,7 +90,7 @@
     <table>
         <tr>
             <td class="imagen-logo">
-                <img src="https://i.ibb.co/DQstGsn/favicon1.png" alt="logo" width="110" height="110">
+                <img src="http://44.220.48.225/favicon1.png" alt="logo" width="110" height="110">
             </td>
         </tr>
         <tr>
@@ -100,14 +100,14 @@
         </tr>
         <tr>
             <td class="titulo-principal">
-                <span>CERTIFICADO DE PRACTICAS PRE-PROFESIONALES</span>
+                <span>CONSTANCIA DE PRACTICAS PRE-PROFESIONALES</span>
             </td>
         </tr>
         <tr>
             <td class="mensaje-ppp">
                 <span>Por medio de la presente certificamos que el estudiante 
                     <?php if(!isset($data[0]['nombre_estudiante'])) { echo 'SIN NOMBRE'; }else{ echo $data[0]['nombre_estudiante']; }?> 
-                    con cédula de identidad No. <?php if(!isset($data[0]['cedula'])) { echo '099999999'; }else{ echo $data[0]['cedula']; }?> , 
+                    con Documento Nacional de Identidad No. <?php if(!isset($data[0]['cedula'])) { echo '099999999'; }else{ echo $data[0]['cedula']; }?> , 
                     de la carrera <?php if(!isset($data[0]['nombre_carrera'])) { echo 'SIN CARRERA'; }else{ echo $data[0]['nombre_carrera']; }?> , 
                     ha cumplido con las siguientes prácticas pre-profesionales de tipo <?php echo $data[0]['tipo'] ?>:</span>
             </td>
@@ -161,7 +161,7 @@
                 <span>______________________________</span>
                 <br>
                 <br>
-                <span>Gestor de PPP</span>
+                <span>Representante de la Empresa</span>
             </td>
             <td class="w23-separar-firmas">
                 <span>______________________________</span>

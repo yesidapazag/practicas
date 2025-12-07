@@ -54,9 +54,12 @@ getModal('modals_reporte_ppp_comunitario', $data);
             <?php if ($_SESSION['permisos_modulo']['r']) { ?>
                 <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12 col-12">
                     <button class="btn btn-outline-info" id="pppEmpresarial"><i class="fas fa-print" aria-hidden="true"></i>
-                        Imprimir certificado de practicas pre-profesionales (Empresariales)</button>
+                        Imprimir constancia de practicas pre-profesionales (Empresariales)</button>
                     <button class="btn btn-outline-warning"  id="pppComunitario"><i class="fas fa-print" aria-hidden="true"></i>
-                        Imprimir certificado de practicas pre-profesionales (Vinculacion con la Sociedad)</button>
+                        Imprimir constancia de practicas pre-profesionales (Vinculacion con la Sociedad)</button>
+                    <button class="btn btn-outline-secondary" id="pppFichas"><i class="fas fa-file-pdf" aria-hidden="true"></i>
+                        Imprimir fichas de monitoreo y evaluación (PPP)
+                        </button>
                 </div>
             <?php } ?>
         </div>

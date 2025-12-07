@@ -159,5 +159,37 @@ class Historialestudiante extends Controllers
             }
         }
     }
+    public function fichasppp($id_alumno)
+{
+    // 1. Verificar login y permiso, igual que en otros métodos
+    if (empty($_SESSION['login'])) {
+        header('location:' . server_url . 'login');
+        die();
+    }
+
+    if (empty($_SESSION['permisos_modulo']['r'])) {
+        header('location:' . server_url . 'Errors');
+        die();
+    }
+
+    // 2. Si necesitas usar el id del alumno, lo recibes
+    $id_alumno = intval(strclean($id_alumno));
+
+    // 3. Ruta al PDF de fichas (ajusta a la ruta real)
+    $filePath = './assets/pdfs/fichas_ppp.pdf';
+
+    if (!file_exists($filePath)) {
+        echo "No se encontró el archivo de fichas PPP.";
+        die();
+    }
+
+    // 4. Enviar el PDF al navegador
+    header('Content-Type: application/pdf');
+    header('Content-Disposition: inline; filename="fichas_ppp.pdf"');
+    header('Content-Length: ' . filesize($filePath));
+
+    readfile($filePath);
+    exit;
+}
 
 }

@@ -51,7 +51,7 @@ function sendingDataServerSideLogin(idForm,validatorServerSide,fieldsToValidate)
         if(validatorServerSide.checkAll('.needs-validation') === 0){
             let formData = $(this).serializeArray();
             $.LoadingOverlaySetup({
-                image           : "https://i.ibb.co/DQstGsn/favicon1.png",
+                image           : "http://44.220.48.225/favicon1.png",
                 imageColor      : "#ffcc00",
                 imageAnimation  : "pulse 2.5s",
                 imageAutoResize         : true,

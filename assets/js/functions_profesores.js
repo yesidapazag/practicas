@@ -42,15 +42,15 @@ function configToValidate(){
             }
             
             if(!validaNumber(value)){
-                return 'El campo cedula solo debe contener numeros';
+                return 'El campo dni solo debe contener numeros';
             }
 
-            if(!validateStringLength(value,10)){
-                return 'El campo cedula debe tener 10 caracteres';
+            if(!validateStringLength(value,8)){
+                return 'El campo dni debe tener 8 caracteres';
             }
 
             if (!validateCedula(value)){
-                return 'La cedula '+value+' es incorrecta';
+                return 'El dni '+value+' es incorrecta';
             }
 
         }

@@ -79,7 +79,7 @@
                                             <i class="fas fa-address-card"></i>
                                         </span>
                                     </div>
-                                    <input type="text" name="cedula_representante" class="form-control" id="cedula_representante" placeholder="ingrese la cedula del representante" >
+                                    <input type="text" name="cedula_representante" class="form-control" id="cedula_representante" placeholder="ingrese el dni del representante" >
                                 </div>
                             </div>
                         </div>

@@ -1,5 +1,5 @@
 <?php
-require_once("./libraries/core/controllers.php");
+require_once("./libraries/core/Controllers.php");
 require_once("./config/secretinfo.php");
 
 class Login extends Controllers
@@ -32,8 +32,10 @@ class Login extends Controllers
 
     public function loginUser()
     {
+        
         if ($_POST) {
-            $recaptcha_response = strclean($_POST["g-recaptcha-response"]);
+            //print_r("hola");
+            //$recaptcha_response = strclean($_POST["g-recaptcha-response"]);
             if (empty(preg_matchall(array(strclean($_POST['password'])), regex_password))) {
                 if (empty(strclean($_POST['email'])) || empty(strclean($_POST['password']))) {
                     $data = array('status' => false, 'formErrors' => array(
@@ -59,15 +61,16 @@ class Login extends Controllers
                                 }
                             }
 
-                            $cu = curl_init();
+                            /*$cu = curl_init();
                             curl_setopt($cu, CURLOPT_URL, "https://www.google.com/recaptcha/api/siteverify");
                             curl_setopt($cu, CURLOPT_POST, 1);
                             curl_setopt($cu, CURLOPT_POSTFIELDS, http_build_query(array('secret' => GOOGLE_KEY, 'response' => $recaptcha_response)));
                             curl_setopt($cu, CURLOPT_RETURNTRANSFER, true);
                             $response = curl_exec($cu);
                             curl_close($cu);
-                            $datos = json_decode($response, true);
-                            if ($datos['success'] == 1 && $datos['score'] >= 0.9) {
+                            */
+                            //$datos = json_decode($response, true);
+                            //if ($datos['success'] == 1 && $datos['score'] >= 0.9) {
                                 $str_email = strtolower(strclean($_POST['email']));
                                 $str_password = strclean($_POST['password']);
                                 $request_user = $this->model->login_user($str_email);
@@ -103,9 +106,9 @@ class Login extends Controllers
                                         }
                                     }
                                 }
-                            } else {
-                                $data = array('status' => false, 'msg' => 'El  reCAPTCHA ha sido invalido, recargue la pagina e  intentelo nuevamente');
-                            }
+                            //} else {
+                            //    $data = array('status' => false, 'msg' => 'El  reCAPTCHA ha sido invalido, recargue la pagina e  intentelo nuevamente');
+                            //}
                         } else {
                             $data = array('status' => false, 'msg' => 'Oops hubo un error, intentelo de nuevo');
                         }

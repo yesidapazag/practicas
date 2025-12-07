@@ -150,7 +150,7 @@ function sendingDataServerSide(idForm,validatorServerSide,fieldsToValidate,listC
         if(validatorServerSide.checkAll('.needs-validation') === 0){
             let formData = $(this).serializeArray();
             $.LoadingOverlaySetup({
-                image           : "https://i.ibb.co/DQstGsn/favicon1.png",
+                image           : "http://44.220.48.225/favicon1.png",
                 imageColor      : "#ffcc00",
                 imageAnimation  : "pulse 2.5s",
                 imageAutoResize         : true,
@@ -208,7 +208,7 @@ function deleteServerSide(url,id,text,nameSelectortable,id_extra=''){
             (async () => {
                 try {
                     $.LoadingOverlaySetup({
-                        image           : "https://i.ibb.co/DQstGsn/favicon1.png",
+                        image           : "http://44.220.48.225/favicon1.png",
                         imageColor      : "#ffcc00",
                         imageAnimation  : "pulse 2.5s",
                         imageAutoResize         : true,
@@ -303,7 +303,7 @@ function abrir_modal_reporte(idModal){
 
 function showLoader(){
     $.LoadingOverlaySetup({
-        image           : "https://i.ibb.co/DQstGsn/favicon1.png",
+        image           : "http://44.220.48.225/favicon1.png",
         imageColor      : "#ffcc00",
         imageAnimation  : "pulse 2.5s",
         imageAutoResize         : true,

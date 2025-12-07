@@ -23,7 +23,7 @@ function fntSetBackups(rbd){
     }).then((result) => {
         if (result.isConfirmed) {
             $.LoadingOverlaySetup({
-                image           : "https://i.ibb.co/DQstGsn/favicon1.png",
+                image           : "http://44.220.48.225/favicon1.png",
                 imageColor      : "#ffcc00",
                 imageAnimation  : "pulse 2.5s",
                 imageAutoResize         : true,
@@ -34,7 +34,7 @@ function fntSetBackups(rbd){
                 mensaje("error","Error","Opps! hubo un problema esta base de datos no existe");
             }else{
                 $.LoadingOverlaySetup({
-                    image           : "https://i.ibb.co/DQstGsn/favicon1.png",
+                    image           : "http://44.220.48.225/favicon1.png",
                     imageColor      : "#ffcc00",
                     imageAnimation  : "pulse 2.5s",
                     imageAutoResize         : true,
@@ -75,7 +75,7 @@ function fntDeleteBackup(rbd){
     }).then((result) => {
         if (result.isConfirmed) {
             $.LoadingOverlaySetup({
-                image           : "https://i.ibb.co/DQstGsn/favicon1.png",
+                image           : "http://44.220.48.225/favicon1.png",
                 imageColor      : "#ffcc00",
                 imageAnimation  : "pulse 2.5s",
                 imageAutoResize         : true,
@@ -86,7 +86,7 @@ function fntDeleteBackup(rbd){
                 mensaje("error","Error","Opps! hubo un problema esta base de datos no existe");
             }else{
                 $.LoadingOverlaySetup({
-                    image           : "https://i.ibb.co/DQstGsn/favicon1.png",
+                    image           : "http://44.220.48.225/favicon1.png",
                     imageColor      : "#ffcc00",
                     imageAnimation  : "pulse 2.5s",
                     imageAutoResize         : true,
@@ -127,7 +127,7 @@ function fntBackups(tableRespaldo){
         }).then((result) => {
             if (result.isConfirmed) {
                 $.LoadingOverlaySetup({
-                    image           : "https://i.ibb.co/DQstGsn/favicon1.png",
+                    image           : "http://44.220.48.225/favicon1.png",
                     imageColor      : "#ffcc00",
                     imageAnimation  : "pulse 2.5s",
                     imageAutoResize         : true,

@@ -9,7 +9,7 @@
                         <div class="container">
                             <div class="row">
                                 <div class="col-12">
-                                    <img class="mx-auto d-block" src="https://i.ibb.co/DQstGsn/favicon1.png" width="150">
+                                    <img class="mx-auto d-block" src="http://44.220.48.225/favicon1.png" width="150">
                                 </div>
                             </div>
                             <hr width="350">
@@ -33,7 +33,7 @@
                     </div>
                 </div>
                 <div class="simple-footer mt-5">
-                    Copyright &copy; Instituto Tecnológico Superior Tres De Marzo - <?php echo date("Y"); ?> </div>
+                    Copyright &copy; Instituto Tecnológico Superior Publico Jorge Basadre - <?php echo date("Y"); ?> </div>
             </div>
         </section>
     </div>

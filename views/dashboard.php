@@ -2,7 +2,7 @@
 ?>
 <section class="section">
     <div class="section-header">
-        <h1>INSTITUTO SUPERIOR TECNOLÓGICO TRES DE MARZO -  
+        <h1>Instituto Superior Tecnológico Publico Jorge Basadre -  
         <?php if ($_SESSION['user_data']['id_usuario'] == 1) { ?>
             ADMINISTRADOR
         <?php } else {?>
@@ -84,16 +84,16 @@
                     </ol>
                     <div class="carousel-inner">
                         <div class="carousel-item active">
-                            <img class="d-block w-100" src="https://i.ibb.co/6F73wYt/Negro-y-Azul-Ne-n-Tecnolog-a-Promoci-n-en-L-nea-Video-de-Promoci-n-de-Ciber-Lunes-600-1920-px-600-80.gif" alt="First slide">
+                            <img class="d-block w-100" src="http://44.220.48.225/iestpjbasadre.jpg" alt="First slide">
                         </div>
                         <div class="carousel-item">
-                            <img class="d-block w-100" src="https://i.ibb.co/8YcYdCZ/Navy-Grey-Modern-Minimalist-Business-Accounting-Banner-Landscape-1920-600-px.gif" alt="Second slide">
+                            <img class="d-block w-100" src="http://44.220.48.225/iestpjbasadre.jpg" alt="Second slide">
                         </div>
                         <div class="carousel-item">
-                            <img class="d-block w-100" src="https://i.ibb.co/pnJTYdV/Blue-Air-Conditioning-Promo-Instagram-Post.gif" alt="Third slide">
+                            <img class="d-block w-100" src="http://44.220.48.225/iestpjbasadre.jpg" alt="Third slide">
                         </div>
                         <div class="carousel-item">
-                            <img class="d-block w-100" src="https://i.ibb.co/5vSgD1r/Blue-Air-Conditioning-Promo-Facebook-Post-1920-600-px.gif" alt="four slide">
+                            <img class="d-block w-100" src="http://44.220.48.225/iestpjbasadre.jpg" alt="four slide">
                         </div>
                     </div>
                     <a class="carousel-control-prev" href="#carouselExampleIndicators2" role="button" data-slide="prev">

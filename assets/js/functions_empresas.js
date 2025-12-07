@@ -104,7 +104,7 @@ function configToValidate(){
             }
 
             if (!validateCedula(value)){
-                return 'La cedula del representante '+value+' es invalido';
+                return 'El dni del representante '+value+' es invalido';
             }
 
         }

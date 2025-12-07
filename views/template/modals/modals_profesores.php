@@ -19,7 +19,7 @@
                                             <i class="fas fa-address-card"></i>
                                         </span>
                                     </div>
-                                    <input type="text" name="cedula" class="form-control" id="cedula" placeholder="ingrese la cedula" >
+                                    <input type="text" name="cedula" class="form-control" id="cedula" placeholder="ingrese el dni" >
                                 </div>
                             </div>
                         </div>

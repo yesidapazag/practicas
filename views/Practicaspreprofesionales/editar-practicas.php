@@ -119,7 +119,7 @@
                                 </div>
                                 <div class="col-md-6">
                                     <div class="form-group">
-                                        <label><b>deparamento (maximo 80 caracteres):</b></label>
+                                        <label><b>departamento (maximo 80 caracteres):</b></label>
                                         <div class="input-group">
                                             <input type="text" name="departamento_ep" class="form-control" id="departamento_ep" value="<?php echo $data['practicas_data']['departamento']; ?>">
                                         </div>

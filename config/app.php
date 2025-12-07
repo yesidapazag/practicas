@@ -15,4 +15,4 @@
     const views = "views/";
     const company = "Sistema Control ppp";
 
-    date_default_timezone_set("America/Guayaquil");
+    date_default_timezone_set("America/Lima");

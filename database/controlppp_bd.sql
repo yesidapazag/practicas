@@ -196,28 +196,21 @@ INSERT INTO Permisos (id_modulo,id_rol,r,w,u,d) VALUES (10,2,1,0,0,0);
 INSERT INTO Permisos (id_modulo,id_rol,r,w,u,d) VALUES (1,3,1,1,1,1);
 
 
-INSERT INTO Carreras (nombre_carrera,descripcion,estado,fecha_crea) values ("Tecnología Superior en Administración","no hay descripcion",0,now());
-INSERT INTO Carreras (nombre_carrera,descripcion,estado,fecha_crea) values ("Tecnología Superior en Contabilidad","El objeto de estudio de la carrera de Tecnología Superior en Contabilidad es el estudio del proceso contable y las variaciones del patrimonio a través del tiempo",1,now());
-INSERT INTO Carreras (nombre_carrera,descripcion,estado,fecha_crea) values ("Tecnología Superior en Desarrollo de Software","Formar profesionales con la capacidad para desarrollar aplicaciones informáticas, con conocimientos, estrategias y criterio a nivel corporativo; para satisfacer las necesidades de las empresas públicas y privadas mejorando su productividad y desarrollo, teniendo como cimiento la ética, la responsabilidad y el compromiso con la sociedad",1,now());
-INSERT INTO Carreras (nombre_carrera,descripcion,estado,fecha_crea) values ("Tecnología Superior en Electricidad","Desarrollar competencias profesionales en el campo de la generación de energía eléctrica en función de la tendencia del uso y aplicación de las energías renovables, amigables con el ambiente",1,now());
-INSERT INTO Carreras (nombre_carrera,descripcion,estado,fecha_crea) values ("Tecnología Superior en Electrónica","Desarrollar competencias profesionales en el campo de la generación de energía eléctrica en función de la tendencia del uso y aplicación de las energías renovables, amigables con el ambiente",1,now());
-INSERT INTO Carreras (nombre_carrera,descripcion,estado,fecha_crea) values ("Tecnología Superior en Mecánica Automotriz","Realizar el diagnostico, mantenimiento y reparación del motor de combustión interna y sus sistemas, considerando especificaciones técnicas del fabricante, regulaciones de entidades de control, protección del medio ambiente y normas de seguridad industrial e higiene laboral",1,now());
-INSERT INTO Carreras (nombre_carrera,descripcion,estado,fecha_crea) values ("Tecnología Superior en Producción Agrícola","Formar tecnólogos superiores en producción en agrícola con conocimientos teóricos prácticos, en los proceso de diagnóstico, control y ejecución de operaciones en el cultivo con valores éticos, innovadores, emprendedores, preservando la interculturalidad y competentes",1,now());
-INSERT INTO Carreras (nombre_carrera,descripcion,estado,fecha_crea) values ("Tecnología Superior en Producción Pecuaria","Formar tecnólogos superiores en producción pecuaria, a través de un proceso de formación integral innovador, con habilidades, destrezas, conocimientos y valores, que le permitan aportar soluciones eficientes para el crecimiento y desarrollo del sector pecuario nacional",1,now());
-INSERT INTO Carreras (nombre_carrera,descripcion,estado,fecha_crea) values ("Tecnología Superior en Desarrollo Infantil","Formar profesionales a nivel tecnológico superior con calidad humana capaces de diseñar, ejecutar y evaluar procesos de atención integral a la primera infancia y a mujeres estantes, que integren conocimientos teórico-prácticos en la generación de estrategias, técnicas y herramientas de cuidado materno infantil",1,now());
-INSERT INTO Carreras (nombre_carrera,descripcion,estado,fecha_crea) values ("Tecnología Superior en Seguridad Ciudadana y Orden Púbilco","Formar profesionales a nivel tecnológico superior con calidad humana capaces de diseñar, ejecutar y evaluar procesos de atención integral a la primera infancia y a mujeres estantes, que integren conocimientos teórico-prácticos en la generación de estrategias, técnicas y herramientas de cuidado materno infantil",1,now());
+INSERT INTO Carreras (nombre_carrera,descripcion,estado,fecha_crea) values ("Administracion de plataformas Web","no hay descripcion",0,now());
+INSERT INTO Carreras (nombre_carrera,descripcion,estado,fecha_crea) values ("Electronica","no hay descripcion",1,now());
+INSERT INTO Carreras (nombre_carrera,descripcion,estado,fecha_crea) values ("Enfermeria","no hay descripcion",1,now());
+INSERT INTO Carreras (nombre_carrera,descripcion,estado,fecha_crea) values ("Contabilidad","no hay descripcion",1,now());
+INSERT INTO Carreras (nombre_carrera,descripcion,estado,fecha_crea) values ("Mecanica","no hay descripcion",1,now());
 
 
-INSERT INTO Campus (nombre_campus,descripcion,estado,fecha_crea) values ("Campus Cuerpo Docente Matriz Chimbo","no hay descripcion",1,now());
-INSERT INTO Campus (nombre_campus,descripcion,estado,fecha_crea) values ("Campus Campus Guaranda","no hay descripcion",1,now());
-INSERT INTO Campus (nombre_campus,descripcion,estado,fecha_crea) values ("Campus Campus Ángel Polibio Chávez","no hay descripcion",1,now());
-INSERT INTO Campus (nombre_campus,descripcion,estado,fecha_crea) values ("Campus Campus San Pablo","no hay descripcion",1,now());
-INSERT INTO Campus (nombre_campus,descripcion,estado,fecha_crea) values ("Campus Simiátug","no hay descripcion",1,now());
-
-
+INSERT INTO Campus (nombre_campus,descripcion,estado,fecha_crea) values ("Campus 1","no hay descripcion",1,now());
+INSERT INTO Campus (nombre_campus,descripcion,estado,fecha_crea) values ("Campus 2","no hay descripcion",1,now());
+INSERT INTO Campus (nombre_campus,descripcion,estado,fecha_crea) values ("Campus 3","no hay descripcion",1,now());
+INSERT INTO Campus (nombre_campus,descripcion,estado,fecha_crea) values ("Campus 4","no hay descripcion",1,now());
+INSERT INTO Campus (nombre_campus,descripcion,estado,fecha_crea) values ("Campus 5","no hay descripcion",1,now());
 
 
 
 INSERT INTO Usuarios (usuario,password,email_institucional,email_activo,id_rol,estado,fecha_crea) 
-    VALUES ("superadmin","$2y$10$nLtnKbUrAQnMMfWi9bqsEuQ53U5k1pKCRsKYWEw0x/R5hgKNcHiYK","jjhuacon@est.itsgg.edu.ec",1,1,1,now());
+    VALUES ("superadmin","$2y$10$nLtnKbUrAQnMMfWi9bqsEuQ53U5k1pKCRsKYWEw0x/R5hgKNcHiYK","dvconn@gmail.com",1,1,1,now());
 

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta content="width=device-width, initial-scale=1, maximum-scale=1, shrink-to-fit=no" name="viewport">
     <title><?php echo $data['page_title']; ?></title>
-    <link rel="icon" type="image/png" href="https://i.ibb.co/DQstGsn/favicon1.png" sizes="16x16" />
+    <link rel="icon" type="image/png" href="http://44.220.48.225/favicon1.png" sizes="16x16" />
 
     
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
@@ -22,7 +22,7 @@
         <div class="row">
           <div class="col-12 col-sm-8 offset-sm-2 col-md-6 offset-md-3 col-lg-6 offset-lg-3 col-xl-4 offset-xl-4">
             <div class="login-brand">
-                <img src="https://i.ibb.co/DQstGsn/favicon1.png" alt="logo" width="100">
+                <img src="http://44.220.48.225/favicon1.png" alt="logo" width="100">
             </div>
             <div class="sw-social-bar">
                 <a href="https://www.facebook.com/ist.tresdemarzo"  class="sw-icon sw-icon-facebook"   target="_blank"><i class="fab fa-facebook" style="font-size: 20px;"></i></a>
@@ -93,7 +93,7 @@
                 </div>
             </div>
             <div class="simple-footer" style="color:white;font-weight:700;">
-                Copyright &copy; Instituto Tecnológico Superior Tres De Marzo - <?php echo date("Y");?>
+                Copyright &copy; Instituto Tecnológico Superior Publico Jorge Basadre - <?php echo date("Y");?>
             </div>
             </div>
         </div>
