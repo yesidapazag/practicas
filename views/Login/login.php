@@ -25,10 +25,10 @@
                 <img src="http://44.220.48.225/favicon1.png" alt="logo" width="100">
             </div>
             <div class="sw-social-bar">
-                <a href="https://www.facebook.com/ist.tresdemarzo"  class="sw-icon sw-icon-facebook"   target="_blank"><i class="fab fa-facebook" style="font-size: 20px;"></i></a>
-                <a href="https://twitter.com/ist_tresdemarzo"       class="sw-icon sw-icon-twitter"    target="_blank"><i class="fab fa-twitter"  style="font-size: 20px;"></i></a>
-                <a href="https://www.instagram.com/ist.tresdemarzo" class="sw-icon sw-icon-instagram" target="_blank"><i class="fab fa-instagram" style="font-size: 20px;"></i></a>
-                <a href="https://api.whatsapp.com/send/?phone=%2B593982760474&text=%C2%A1Estoy+interesado%21&type=phone_number&app_absent=0" 
+                <a href="https://www.facebook.com/tecnologicojbasadre"  class="sw-icon sw-icon-facebook"   target="_blank"><i class="fab fa-facebook" style="font-size: 20px;"></i></a>
+                <a href="https://twitter.com/JBmollendo"       class="sw-icon sw-icon-twitter"    target="_blank"><i class="fab fa-twitter"  style="font-size: 20px;"></i></a>
+                <a href="https://www.instagram.com/jbmollen.do" class="sw-icon sw-icon-instagram" target="_blank"><i class="fab fa-instagram" style="font-size: 20px;"></i></a>
+                <a href="https://api.whatsapp.com/send/?phone=%2B51942651648&text=%C2%A1Estoy+interesado%21&type=phone_number&app_absent=0" 
                                                                     class="sw-icon sw-icon-whatsapp" target="_blank"><i class="fab fa-whatsapp whatsapp-icon" style="font-size: 20px;"></i></a>
             </div>
             <div class="card shadow mb-5 bg-body" style="margin:0 auto;">

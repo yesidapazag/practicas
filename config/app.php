@@ -13,6 +13,6 @@
 
     const libs = "libraries/";
     const views = "views/";
-    const company = "Sistema Control ppp";
+    const company = "Sistema Control practicas";
 
     date_default_timezone_set("America/Lima");

@@ -1,6 +1,6 @@
 <?php 
 	$controller = ucwords($controller);
-	$controllerFile = "Controllers/".$controller.".php";
+	$controllerFile = "controllers/".$controller.".php";
 	if(file_exists($controllerFile))
 	{
 		require_once($controllerFile);
@@ -11,10 +11,10 @@
 		{
 			$controller->{$method}($params);
 		}else{
-			require_once("Controllers/Error.php");
+			require_once("controllers/Error.php");
 		}
 	}else{
-		require_once("Controllers/Error.php");
+		require_once("controllers/Error.php");
 	}
 
 ?>
